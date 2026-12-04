@@ -7,7 +7,7 @@
   "liveSourcePatch": "16.23",
   "previousPatch": "26.22",
   "previousSourcePatch": "16.22",
-  "generatedAt": "2026-12-04T07:57:14Z",
+  "generatedAt": "2026-12-04T20:51:41Z",
   "notes": "Current patch is primary. Previous patch is blended as fallback when the live patch is fresh, incomplete, or unavailable. Invalid fetches never replace last-known-good data.",
   "patches": [
     {
@@ -18,21 +18,21 @@
       "bracket": "Gold+",
       "region": "GLOBAL",
       "updated": "2026-12-04",
-      "coverage": 35,
-      "coverageRatio": 0.921,
-      "sampleCount": 411266005,
+      "coverage": 37,
+      "coverageRatio": 0.974,
+      "sampleCount": 424747225,
       "roleSamples": {
-        "top": 82253201,
-        "jungle": 82253201,
-        "mid": 82253201,
-        "adc": 82253201,
-        "support": 82253201
+        "top": 84949445,
+        "jungle": 84949445,
+        "mid": 84949445,
+        "adc": 84949445,
+        "support": 84949445
       },
       "confidence": "high",
       "roles": {
         "top": {
           "Renekton": {
-            "tier": "B",
+            "tier": "B+",
             "winrate": 50.87,
             "strong": [
               "Gragas",
@@ -46,8 +46,8 @@
             ]
           },
           "Malphite": {
-            "tier": "B",
-            "winrate": 52.39,
+            "tier": "B+",
+            "winrate": 52.38,
             "strong": [],
             "weak": []
           },
@@ -58,32 +58,32 @@
             "weak": []
           },
           "Mordekaiser": {
-            "tier": "A-",
+            "tier": "B+",
             "winrate": 52.24,
             "strong": [],
             "weak": []
           },
           "Sion": {
-            "tier": "S",
-            "winrate": 51.84,
+            "tier": "S-",
+            "winrate": 51.85,
             "strong": [],
             "weak": []
           },
           "Garen": {
-            "tier": "S",
-            "winrate": 52.47,
+            "tier": "S-",
+            "winrate": 52.48,
             "strong": [],
             "weak": []
           },
           "Darius": {
             "tier": "S+",
-            "winrate": 51.35,
+            "winrate": 51.38,
             "strong": [],
             "weak": []
           },
           "Olaf": {
-            "tier": "A",
-            "winrate": 50.99,
+            "tier": "A+",
+            "winrate": 50.98,
             "strong": [
               "Kennen",
               "Jayce",
@@ -97,27 +97,33 @@
           },
           "Heimerdinger": {
             "tier": "B",
-            "winrate": 51.01,
+            "winrate": 51.04,
+            "strong": [],
+            "weak": []
+          },
+          "Yorick": {
+            "tier": "B",
+            "winrate": 50.93,
             "strong": [],
             "weak": []
           },
           "Galio": {
             "tier": "S+",
-            "winrate": 52.24,
+            "winrate": 52.23,
             "strong": [],
             "weak": []
           }
         },
         "jungle": {
           "Xin Zhao": {
-            "tier": "B-",
+            "tier": "B",
             "winrate": 51.26,
             "strong": [],
             "weak": []
           },
           "Jarvan IV": {
-            "tier": "A+",
-            "winrate": 51.11,
+            "tier": "A",
+            "winrate": 51.12,
             "strong": [],
             "weak": []
           },
@@ -136,8 +142,8 @@
             ]
           },
           "Volibear": {
-            "tier": "B+",
-            "winrate": 51.77,
+            "tier": "B",
+            "winrate": 51.71,
             "strong": [],
             "weak": [
               "Udyr",
@@ -147,13 +153,13 @@
           },
           "Udyr": {
             "tier": "B-",
-            "winrate": 51.41,
+            "winrate": 51.42,
             "strong": [],
             "weak": []
           },
           "Lillia": {
             "tier": "S-",
-            "winrate": 52.89,
+            "winrate": 52.95,
             "strong": [
               "Jax",
               "Zed",
@@ -167,13 +173,13 @@
           },
           "Vi": {
             "tier": "B",
-            "winrate": 50.31,
+            "winrate": 50.32,
             "strong": [],
             "weak": []
           },
           "Wukong": {
             "tier": "S",
-            "winrate": 53.21,
+            "winrate": 53.22,
             "strong": [
               "Quinn",
               "Zed",
@@ -187,7 +193,7 @@
           },
           "Graves": {
             "tier": "B",
-            "winrate": 50.19,
+            "winrate": 50.18,
             "strong": [
               "Rengar",
               "Diana",
@@ -201,7 +207,7 @@
           },
           "Kindred": {
             "tier": "A",
-            "winrate": 50.66,
+            "winrate": 50.64,
             "strong": [],
             "weak": []
           }
@@ -209,7 +215,7 @@
         "mid": {
           "Ahri": {
             "tier": "S",
-            "winrate": 52.03,
+            "winrate": 52.04,
             "strong": [
               "Pantheon",
               "Anivia",
@@ -223,13 +229,13 @@
           },
           "Annie": {
             "tier": "A",
-            "winrate": 52.74,
+            "winrate": 52.75,
             "strong": [],
             "weak": []
           },
           "Vex": {
             "tier": "B+",
-            "winrate": 52.77,
+            "winrate": 52.79,
             "strong": [
               "Lissandra",
               "Ekko"
@@ -241,34 +247,40 @@
             ]
           },
           "Hwei": {
-            "tier": "S-",
-            "winrate": 51.58,
+            "tier": "A+",
+            "winrate": 51.56,
             "strong": [],
             "weak": []
           },
           "Taliyah": {
             "tier": "B",
-            "winrate": 49.53,
+            "winrate": 49.52,
             "strong": [],
             "weak": []
           },
           "Viktor": {
-            "tier": "S-",
-            "winrate": 50.56,
+            "tier": "A+",
+            "winrate": 50.57,
+            "strong": [],
+            "weak": []
+          },
+          "Sylas": {
+            "tier": "B-",
+            "winrate": 49.41,
             "strong": [],
             "weak": []
           },
           "Anivia": {
-            "tier": "B",
-            "winrate": 50.86,
+            "tier": "B+",
+            "winrate": 50.87,
             "strong": [],
             "weak": []
           }
         },
         "adc": {
           "Ashe": {
-            "tier": "C+",
-            "winrate": 50.34,
+            "tier": "C",
+            "winrate": 50.32,
             "strong": [
               "Samira",
               "Smolder",
@@ -282,13 +294,13 @@
           },
           "Varus": {
             "tier": "C-",
-            "winrate": 50.15,
+            "winrate": 50.18,
             "strong": [],
             "weak": []
           },
           "Xayah": {
-            "tier": "A+",
-            "winrate": 52.16,
+            "tier": "S-",
+            "winrate": 52.17,
             "strong": [
               "Kai'Sa",
               "Ezreal",
@@ -301,8 +313,8 @@
             ]
           },
           "Jinx": {
-            "tier": "S-",
-            "winrate": 51.91,
+            "tier": "S",
+            "winrate": 51.87,
             "strong": [],
             "weak": [
               "Xayah",
@@ -333,7 +345,7 @@
           },
           "Leona": {
             "tier": "A",
-            "winrate": 52.74,
+            "winrate": 52.72,
             "strong": [
               "Sona",
               "Tahm Kench",
@@ -346,8 +358,8 @@
             ]
           },
           "Maokai": {
-            "tier": "B+",
-            "winrate": 52.11,
+            "tier": "A-",
+            "winrate": 52.08,
             "strong": [
               "Brand",
               "Camille",
