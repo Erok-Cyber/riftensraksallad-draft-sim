@@ -7,7 +7,7 @@
   "liveSourcePatch": "16.24",
   "previousPatch": "26.23",
   "previousSourcePatch": "16.23",
-  "generatedAt": "2026-12-19T21:18:44Z",
+  "generatedAt": "2026-12-20T05:01:09Z",
   "notes": "Current patch is primary. Previous patch is blended as fallback when the live patch is fresh, incomplete, or unavailable. Invalid fetches never replace last-known-good data.",
   "patches": [
     {
@@ -17,23 +17,23 @@
       "sourceUrl": "https://lolalytics.com/",
       "bracket": "Gold+",
       "region": "GLOBAL",
-      "updated": "2026-12-19",
-      "coverage": 34,
-      "coverageRatio": 0.895,
-      "sampleCount": 258619265,
+      "updated": "2026-12-20",
+      "coverage": 35,
+      "coverageRatio": 0.921,
+      "sampleCount": 266232935,
       "roleSamples": {
-        "top": 51723853,
-        "jungle": 51723853,
-        "mid": 51723853,
-        "adc": 51723853,
-        "support": 51723853
+        "top": 53246587,
+        "jungle": 53246587,
+        "mid": 53246587,
+        "adc": 53246587,
+        "support": 53246587
       },
-      "confidence": "medium",
+      "confidence": "high",
       "roles": {
         "top": {
           "Renekton": {
-            "tier": "B",
-            "winrate": 50.86,
+            "tier": "B+",
+            "winrate": 50.85,
             "strong": [
               "Gragas",
               "Zaahen",
@@ -46,44 +46,44 @@
             ]
           },
           "Malphite": {
-            "tier": "B+",
-            "winrate": 52.23,
+            "tier": "B",
+            "winrate": 52.25,
             "strong": [],
             "weak": []
           },
           "Shen": {
             "tier": "B+",
-            "winrate": 51.45,
+            "winrate": 51.47,
             "strong": [],
             "weak": []
           },
           "Mordekaiser": {
-            "tier": "A",
+            "tier": "A-",
             "winrate": 52.15,
             "strong": [],
             "weak": []
           },
           "Sion": {
             "tier": "B",
-            "winrate": 51.65,
+            "winrate": 51.67,
             "strong": [],
             "weak": []
           },
           "Garen": {
-            "tier": "S",
-            "winrate": 52.32,
+            "tier": "S-",
+            "winrate": 52.34,
             "strong": [],
             "weak": []
           },
           "Darius": {
-            "tier": "A",
-            "winrate": 50.32,
+            "tier": "A+",
+            "winrate": 50.33,
             "strong": [],
             "weak": []
           },
           "Olaf": {
-            "tier": "S",
-            "winrate": 51.28,
+            "tier": "S-",
+            "winrate": 51.27,
             "strong": [
               "Kennen",
               "Jayce",
@@ -97,33 +97,33 @@
           },
           "Heimerdinger": {
             "tier": "B",
-            "winrate": 51.36,
+            "winrate": 51.37,
             "strong": [],
             "weak": []
           },
           "Galio": {
             "tier": "S",
-            "winrate": 52.03,
+            "winrate": 52.1,
             "strong": [],
             "weak": []
           }
         },
         "jungle": {
           "Xin Zhao": {
-            "tier": "B+",
-            "winrate": 51.16,
+            "tier": "A-",
+            "winrate": 51.17,
             "strong": [],
             "weak": []
           },
           "Jarvan IV": {
             "tier": "S",
-            "winrate": 51.23,
+            "winrate": 51.25,
             "strong": [],
             "weak": []
           },
           "Viego": {
             "tier": "A+",
-            "winrate": 50.93,
+            "winrate": 50.95,
             "strong": [
               "Diana",
               "Vi",
@@ -137,7 +137,7 @@
           },
           "Volibear": {
             "tier": "A-",
-            "winrate": 51.59,
+            "winrate": 51.54,
             "strong": [],
             "weak": [
               "Udyr",
@@ -147,13 +147,13 @@
           },
           "Udyr": {
             "tier": "B-",
-            "winrate": 51.34,
+            "winrate": 51.39,
             "strong": [],
             "weak": []
           },
           "Lillia": {
-            "tier": "S",
-            "winrate": 52.83,
+            "tier": "A+",
+            "winrate": 52.82,
             "strong": [
               "Jax",
               "Zed",
@@ -167,12 +167,12 @@
           },
           "Vi": {
             "tier": "C+",
-            "winrate": 50.44,
+            "winrate": 50.43,
             "strong": [],
             "weak": []
           },
           "Wukong": {
-            "tier": "A+",
+            "tier": "S-",
             "winrate": 52.12,
             "strong": [
               "Quinn",
@@ -187,7 +187,7 @@
           },
           "Graves": {
             "tier": "B+",
-            "winrate": 49.99,
+            "winrate": 50.0,
             "strong": [
               "Rengar",
               "Diana",
@@ -200,16 +200,16 @@
             ]
           },
           "Kindred": {
-            "tier": "B+",
-            "winrate": 50.39,
+            "tier": "B",
+            "winrate": 50.42,
             "strong": [],
             "weak": []
           }
         },
         "mid": {
           "Ahri": {
-            "tier": "S",
-            "winrate": 52.04,
+            "tier": "S+",
+            "winrate": 52.05,
             "strong": [
               "Pantheon",
               "Anivia",
@@ -222,13 +222,13 @@
             ]
           },
           "Annie": {
-            "tier": "S-",
-            "winrate": 52.92,
+            "tier": "A+",
+            "winrate": 52.94,
             "strong": [],
             "weak": []
           },
           "Vex": {
-            "tier": "A+",
+            "tier": "S-",
             "winrate": 52.73,
             "strong": [
               "Lissandra",
@@ -241,28 +241,34 @@
             ]
           },
           "Hwei": {
-            "tier": "A",
-            "winrate": 51.56,
+            "tier": "A-",
+            "winrate": 51.59,
+            "strong": [],
+            "weak": []
+          },
+          "Taliyah": {
+            "tier": "B-",
+            "winrate": 49.55,
             "strong": [],
             "weak": []
           },
           "Viktor": {
             "tier": "A",
-            "winrate": 50.78,
+            "winrate": 50.86,
             "strong": [],
             "weak": []
           },
           "Anivia": {
-            "tier": "B-",
-            "winrate": 51.05,
+            "tier": "B",
+            "winrate": 51.11,
             "strong": [],
             "weak": []
           }
         },
         "adc": {
           "Ashe": {
-            "tier": "C",
-            "winrate": 50.41,
+            "tier": "C+",
+            "winrate": 50.42,
             "strong": [
               "Samira",
               "Smolder",
@@ -275,13 +281,13 @@
             ]
           },
           "Varus": {
-            "tier": "C+",
-            "winrate": 50.53,
+            "tier": "B-",
+            "winrate": 50.55,
             "strong": [],
             "weak": []
           },
           "Xayah": {
-            "tier": "B+",
+            "tier": "A-",
             "winrate": 51.45,
             "strong": [
               "Kai'Sa",
@@ -305,7 +311,7 @@
           },
           "Senna": {
             "tier": "C",
-            "winrate": 50.37,
+            "winrate": 50.31,
             "strong": [],
             "weak": []
           }
@@ -327,7 +333,7 @@
           },
           "Leona": {
             "tier": "A+",
-            "winrate": 52.14,
+            "winrate": 52.16,
             "strong": [
               "Sona",
               "Tahm Kench",
@@ -340,8 +346,8 @@
             ]
           },
           "Maokai": {
-            "tier": "B",
-            "winrate": 52.07,
+            "tier": "B+",
+            "winrate": 52.11,
             "strong": [
               "Brand",
               "Camille",
@@ -363,7 +369,7 @@
       "sourceUrl": "https://lolalytics.com/",
       "bracket": "Gold+",
       "region": "GLOBAL",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "coverage": 35,
       "coverageRatio": 0.921,
       "sampleCount": 535961950,
