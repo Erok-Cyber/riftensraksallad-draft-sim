@@ -7,7 +7,7 @@
   "liveSourcePatch": "16.24",
   "previousPatch": "26.23",
   "previousSourcePatch": "16.23",
-  "generatedAt": "2027-01-01T19:52:32Z",
+  "generatedAt": "2027-01-02T06:16:47Z",
   "notes": "Current patch is primary. Previous patch is blended as fallback when the live patch is fresh, incomplete, or unavailable. Invalid fetches never replace last-known-good data.",
   "patches": [
     {
@@ -17,23 +17,23 @@
       "sourceUrl": "https://lolalytics.com/",
       "bracket": "Gold+",
       "region": "GLOBAL",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "coverage": 35,
       "coverageRatio": 0.921,
-      "sampleCount": 566046555,
+      "sampleCount": 576773355,
       "roleSamples": {
-        "top": 113209311,
-        "jungle": 113209311,
-        "mid": 113209311,
-        "adc": 113209311,
-        "support": 113209311
+        "top": 115354671,
+        "jungle": 115354671,
+        "mid": 115354671,
+        "adc": 115354671,
+        "support": 115354671
       },
       "confidence": "high",
       "roles": {
         "top": {
           "Renekton": {
             "tier": "A-",
-            "winrate": 50.84,
+            "winrate": 50.83,
             "strong": [
               "Gragas",
               "Zaahen",
@@ -52,14 +52,14 @@
             "weak": []
           },
           "Shen": {
-            "tier": "S-",
+            "tier": "A",
             "winrate": 51.53,
             "strong": [],
             "weak": []
           },
           "Mordekaiser": {
             "tier": "B+",
-            "winrate": 52.13,
+            "winrate": 52.15,
             "strong": [],
             "weak": []
           },
@@ -70,7 +70,7 @@
             "weak": []
           },
           "Garen": {
-            "tier": "A",
+            "tier": "A+",
             "winrate": 52.42,
             "strong": [],
             "weak": []
@@ -82,8 +82,8 @@
             "weak": []
           },
           "Olaf": {
-            "tier": "A",
-            "winrate": 51.26,
+            "tier": "S-",
+            "winrate": 51.29,
             "strong": [
               "Kennen",
               "Jayce",
@@ -97,7 +97,7 @@
           },
           "Galio": {
             "tier": "S+",
-            "winrate": 51.91,
+            "winrate": 51.92,
             "strong": [],
             "weak": []
           }
@@ -105,18 +105,18 @@
         "jungle": {
           "Xin Zhao": {
             "tier": "A-",
-            "winrate": 51.14,
+            "winrate": 51.13,
             "strong": [],
             "weak": []
           },
           "Jarvan IV": {
-            "tier": "S-",
-            "winrate": 51.46,
+            "tier": "S",
+            "winrate": 51.41,
             "strong": [],
             "weak": []
           },
           "Viego": {
-            "tier": "A",
+            "tier": "A+",
             "winrate": 50.96,
             "strong": [
               "Diana",
@@ -131,7 +131,7 @@
           },
           "Volibear": {
             "tier": "B-",
-            "winrate": 51.52,
+            "winrate": 51.53,
             "strong": [],
             "weak": [
               "Udyr",
@@ -140,14 +140,14 @@
             ]
           },
           "Udyr": {
-            "tier": "B",
-            "winrate": 51.39,
+            "tier": "B+",
+            "winrate": 51.38,
             "strong": [],
             "weak": []
           },
           "Lillia": {
             "tier": "S+",
-            "winrate": 52.92,
+            "winrate": 52.93,
             "strong": [
               "Jax",
               "Zed",
@@ -160,13 +160,13 @@
             ]
           },
           "Vi": {
-            "tier": "B",
+            "tier": "B-",
             "winrate": 50.51,
             "strong": [],
             "weak": []
           },
           "Wukong": {
-            "tier": "A-",
+            "tier": "A",
             "winrate": 52.23,
             "strong": [
               "Quinn",
@@ -181,7 +181,7 @@
           },
           "Graves": {
             "tier": "A-",
-            "winrate": 50.03,
+            "winrate": 50.02,
             "strong": [
               "Rengar",
               "Diana",
@@ -195,7 +195,7 @@
           },
           "Kindred": {
             "tier": "B",
-            "winrate": 50.49,
+            "winrate": 50.48,
             "strong": [],
             "weak": []
           }
@@ -216,8 +216,8 @@
             ]
           },
           "Annie": {
-            "tier": "A-",
-            "winrate": 52.87,
+            "tier": "A",
+            "winrate": 52.91,
             "strong": [],
             "weak": []
           },
@@ -260,7 +260,7 @@
           },
           "Anivia": {
             "tier": "A-",
-            "winrate": 51.15,
+            "winrate": 51.14,
             "strong": [],
             "weak": []
           }
@@ -268,7 +268,7 @@
         "adc": {
           "Ashe": {
             "tier": "C-",
-            "winrate": 50.27,
+            "winrate": 50.28,
             "strong": [
               "Samira",
               "Smolder",
@@ -288,7 +288,7 @@
           },
           "Xayah": {
             "tier": "B+",
-            "winrate": 51.53,
+            "winrate": 51.54,
             "strong": [
               "Kai'Sa",
               "Ezreal",
@@ -301,7 +301,7 @@
             ]
           },
           "Jinx": {
-            "tier": "S-",
+            "tier": "A+",
             "winrate": 51.85,
             "strong": [],
             "weak": [
@@ -311,7 +311,7 @@
           },
           "Senna": {
             "tier": "C",
-            "winrate": 50.57,
+            "winrate": 50.55,
             "strong": [],
             "weak": []
           }
@@ -347,7 +347,7 @@
           },
           "Maokai": {
             "tier": "A-",
-            "winrate": 52.15,
+            "winrate": 52.16,
             "strong": [
               "Brand",
               "Camille",
@@ -369,7 +369,7 @@
       "sourceUrl": "https://lolalytics.com/",
       "bracket": "Gold+",
       "region": "GLOBAL",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "coverage": 35,
       "coverageRatio": 0.921,
       "sampleCount": 535961950,
